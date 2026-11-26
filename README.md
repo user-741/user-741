@@ -1,1 +1,29 @@
-;-;
+## Hi, I'm Latif
+
+Final-year Bachelor of Cybersecurity student at Victoria University in Melbourne, with three years of freelance IT support experience. I'm also building ClarityMeet, a meeting platform that records meetings, writes summaries and tracks action items.
+
+Looking for entry-level IT Support, Help Desk and Junior Cybersecurity roles.
+
+### Projects
+
+| Project | What it is |
+| --- | --- |
+| [ClarityMeet](https://github.com/user-741/ClarityMeet) | Meeting bot and platform with summaries, tasks and calendar sync. Next.js, TypeScript, Supabase. [Live site](https://claritymeet.vercel.app) |
+| [Ad-blocker](https://github.com/user-741/Ad-blocker) | Network-wide DNS ad blocking for a Raspberry Pi. Bash, dnsmasq |
+| [AppTracker](https://github.com/user-741/AppTracker) | Windows app that tracks time spent in each application. Python, Tkinter |
+
+### Skills
+
+- **IT support:** Windows 10/11, Windows Server, Active Directory, hardware diagnostics, malware removal
+- **Networking:** TCP/IP, DNS, DHCP, VLANs, pfSense, VPNs
+- **Security:** Wireshark, Nmap, Burp Suite, Splunk, Wazuh
+- **Code:** Python, JavaScript, TypeScript, C#, Bash, SQL
+
+### Currently
+
+- Studying for CompTIA A+ and Security+
+- Working on ClarityMeet
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/latifnaderi)
