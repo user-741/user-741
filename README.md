@@ -1,4 +1,4 @@
-## Hi, I'm Latif
+## Hi, I'm Latif Naderi
 
 Final-year Bachelor of Cybersecurity student at Victoria University in Melbourne, with three years of freelance IT support experience. I'm also building ClarityMeet, a meeting platform that records meetings, writes summaries and tracks action items.
 
@@ -27,4 +27,4 @@ Looking for entry-level IT Support, Help Desk and Junior Cybersecurity roles.
 
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/latifnaderi)
+[Website](https://latifnaderi.vercel.app) | [LinkedIn](https://www.linkedin.com/in/latifnaderi)
