@@ -1,6 +1,6 @@
 ## Hi, I'm Latif Naderi
 
-Final-year Bachelor of Cybersecurity student at Victoria University in Melbourne, with three years of freelance IT support experience. I'm also the founder and lead developer of ClarityMeet, a meeting platform that records meetings, writes summaries and tracks action items. I lead a team of four and designed the architecture and the bot server behind it.
+Final-year Bachelor of Cybersecurity student at Victoria University in Melbourne, with three years of freelance IT support experience. I'm also a co-founder and the lead developer of ClarityMeet, a meeting platform that records meetings, writes summaries and tracks action items. Four of us started it together, and I designed the architecture and built the bot server behind it.
 
 Looking for entry-level IT Support, Help Desk and Junior Cybersecurity roles.
 
@@ -8,7 +8,7 @@ Looking for entry-level IT Support, Help Desk and Junior Cybersecurity roles.
 
 | Project | What it is |
 | --- | --- |
-| [ClarityMeet](https://github.com/user-741/ClarityMeet) | Meeting bot and platform with summaries, tasks and calendar sync. Founder and lead developer, team of four. Next.js, TypeScript, Supabase. [Live site](https://claritymeet.vercel.app) |
+| [ClarityMeet](https://github.com/user-741/ClarityMeet) | Meeting bot and platform with summaries, tasks and calendar sync. Co-founder and lead developer, team of four. Next.js, TypeScript, Supabase. [Live site](https://claritymeet.vercel.app) |
 | [File Scanner with Splunk](https://github.com/user-741/file-scanner-splunk) | Real-time file monitoring with hashing, risk scoring, quarantine and Splunk SIEM alerts. Python |
 | [Ad-blocker](https://github.com/user-741/Ad-blocker) | Network-wide DNS ad blocking for a Raspberry Pi. Bash, dnsmasq |
 | [AppTracker](https://github.com/user-741/AppTracker) | Windows app that tracks time spent in each application. Python, Tkinter |
