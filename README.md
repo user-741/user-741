@@ -1,6 +1,6 @@
 ## Hi, I'm Latif Naderi
 
-Final-year Bachelor of Cybersecurity student at Victoria University in Melbourne, with three years of freelance IT support experience. I'm also a co-founder and the lead developer of ClarityMeet, a meeting platform that records meetings, writes summaries and tracks action items. Four of us started it together, and I designed the architecture and built the bot server behind it.
+Bachelor of Cybersecurity graduate from Victoria University in Melbourne, with three years of freelance IT support experience. I'm also a co-founder and the lead developer of ClarityMeet, a meeting platform that records meetings, writes summaries and tracks action items. Four of us started it together, and I designed the architecture and built the bot server behind it.
 
 Looking for entry-level IT Support, Help Desk and Junior Cybersecurity roles.
 
